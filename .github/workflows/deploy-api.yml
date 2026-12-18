@@ -42,7 +42,7 @@ jobs:
         env:
          ECR_REGISTRY: ${{ steps.login-ecr.outputs.registry }}
         run: |
-          IMAGE=$ECR_REGISTRY/$ECR_REPOSITORY:latest
+          IMAGE=303316376645.dkr.ecr.ap-southeast-2.amazonaws.com/the-swagger-api
           docker build \
            -f Dockerfile.api \
            -t $IMAGE \
