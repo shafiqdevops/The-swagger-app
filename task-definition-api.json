@@ -4,12 +4,12 @@
   "requiresCompatibilities": ["FARGATE"],
   "cpu": "512",
   "memory": "1024",
-  "executionRoleArn": "arn:aws:iam::550670296225:role/ecsTaskExecutionRole",
+  "executionRoleArn": "arn:aws:iam::303316376645:user/the-swager",
   "taskRoleArn": "arn:aws:iam::550670296225:role/ecsTaskRole",
   "containerDefinitions": [
     {
       "name": "the-swagger-api",
-      "image": "550670296225.dkr.ecr.ap-southeast-2.amazonaws.com/the-swagger-api:latest",
+      "image": "303316376645.dkr.ecr.ap-southeast-2.amazonaws.com/the-swagger-api",
       "essential": true,
       "portMappings": [
         {
